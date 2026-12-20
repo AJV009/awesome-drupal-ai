@@ -299,6 +299,7 @@ Additional providers available via the AI module: AWS Bedrock, Azure OpenAI, Hug
 - [drupal/ai_lead_chatbot](https://www.drupal.org/project/ai_lead_chatbot) — AI-powered lead generation chatbot ★★
 - [drupal/knova](https://www.drupal.org/project/knova) — Knowledge-based AI chatbot ★★
 - [drupal/smart_faq_chatbot](https://www.drupal.org/project/smart_faq_chatbot) — FAQ-oriented AI chatbot ★★
+- [ReMynd](https://remyndai.com) — macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 
 ### Automation & Workflow (ECA, Agents)
 
